@@ -1,0 +1,862 @@
+{
+  "nombre": "Datos Oficiales (comunidades_capitulos.csv)",
+  "hijos": [
+    {
+      "nombre": "cataluna",
+      "importe": 58558141350.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 15100557030.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de cataluna."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 14250359260.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de cataluna."
+        },
+        {
+          "nombre": "Gastos de personal",
+          "importe": 13212113550.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de cataluna."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 9720294160.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de cataluna."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 1661450300.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de cataluna."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 1619494690.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de cataluna."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1533442280.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de cataluna."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 1261869800.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de cataluna."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 198560280.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de cataluna."
+        }
+      ]
+    },
+    {
+      "nombre": "andalucia",
+      "importe": 48463919950.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 17015173270.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de andalucia."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 11626840310.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de andalucia."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 7931431100.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de andalucia."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 4081696550.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de andalucia."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 3875013120.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de andalucia."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 3053604670.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de andalucia."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 869126600.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de andalucia."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 10726280.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de andalucia."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 308050.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de andalucia."
+        }
+      ]
+    },
+    {
+      "nombre": "comunitat-valenciana",
+      "importe": 38085582200.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 10158733490.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 8366684410.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 8165781100.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 5984256980.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 2352862720.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 1794448380.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 1215884870.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 42930250.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de comunitat-valenciana."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 4000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de comunitat-valenciana."
+        }
+      ]
+    },
+    {
+      "nombre": "madrid",
+      "importe": 35334585550.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 11007944800.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de madrid."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 9045895550.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de madrid."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 7514846130.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de madrid."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 2503357320.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de madrid."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 1595206760.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de madrid."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 1418021590.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de madrid."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1207274130.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de madrid."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 946787660.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de madrid."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 95251610.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de madrid."
+        }
+      ]
+    },
+    {
+      "nombre": "galicia",
+      "importe": 17871830010.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 5309426340.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de galicia."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 3732160210.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de galicia."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 2451511060.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de galicia."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 2311620850.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de galicia."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 1771230740.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de galicia."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1563467770.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de galicia."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 478994500.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de galicia."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 222887180.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de galicia."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 30531360.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de galicia."
+        }
+      ]
+    },
+    {
+      "nombre": "pais-vasco",
+      "importe": 17330185050.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 5981459710.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 4810276430.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 2446024000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1249811750.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 1076861370.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 878941690.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 591631270.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 267417830.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de pais-vasco."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 27761000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de pais-vasco."
+        }
+      ]
+    },
+    {
+      "nombre": "canarias",
+      "importe": 14374916560.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 5071525750.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de canarias."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 3613737530.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de canarias."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 2454800180.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de canarias."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1279246060.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de canarias."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 1147513810.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de canarias."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 646720460.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de canarias."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 120400990.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de canarias."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 40971780.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de canarias."
+        }
+      ]
+    },
+    {
+      "nombre": "castilla-y-leon",
+      "importe": 14228838350.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 4898621680.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 2676644940.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 2363482840.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 1482170410.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1350991350.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 1040702000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 332592310.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de castilla-y-leon."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 83632820.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de castilla-y-leon."
+        }
+      ]
+    },
+    {
+      "nombre": "castilla-la-mancha",
+      "importe": 12562059070.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 4512721570.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 2533819060.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 2054979150.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 1517240300.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 811572000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 778961560.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 295082870.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 47678900.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de castilla-la-mancha."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 10003660.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de castilla-la-mancha."
+        }
+      ]
+    },
+    {
+      "nombre": "murcia",
+      "importe": 9320672830.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 3580300790.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de murcia."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 1971355730.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de murcia."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 1481229870.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de murcia."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 1205147860.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de murcia."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 390712260.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de murcia."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 305177020.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de murcia."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 274639930.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de murcia."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 81143130.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de murcia."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 30966240.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de murcia."
+        }
+      ]
+    },
+    {
+      "nombre": "aragon",
+      "importe": 8895262530.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 3119000760.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de aragon."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 1638042090.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de aragon."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 1624081560.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de aragon."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 1020511720.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de aragon."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 745146640.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de aragon."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 491629370.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de aragon."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 224006650.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de aragon."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 30593740.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de aragon."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 2250000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de aragon."
+        }
+      ]
+    },
+    {
+      "nombre": "illes-balears",
+      "importe": 8465315580.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 2573615670.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de illes-balears."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 2312011240.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de illes-balears."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 1137155920.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de illes-balears."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 1022679170.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de illes-balears."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 815901470.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de illes-balears."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 398532060.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de illes-balears."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 133780900.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de illes-balears."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 39319560.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de illes-balears."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 32319590.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de illes-balears."
+        }
+      ]
+    },
+    {
+      "nombre": "extremadura",
+      "importe": 8283395800.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 2992629670.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de extremadura."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 1854985340.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de extremadura."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 1322547350.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de extremadura."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 869809570.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de extremadura."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 649947130.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de extremadura."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 482873020.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de extremadura."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 84559490.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de extremadura."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 16044230.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de extremadura."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 10000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de extremadura."
+        }
+      ]
+    },
+    {
+      "nombre": "asturias",
+      "importe": 7079598450.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 2491253050.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de asturias."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 1409720720.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de asturias."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 1279335720.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de asturias."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 637376830.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de asturias."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 609343100.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de asturias."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 550245590.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de asturias."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 79565420.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de asturias."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 20758020.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de asturias."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 2000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de asturias."
+        }
+      ]
+    },
+    {
+      "nombre": "navarra",
+      "importe": 7042207940.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 2566474340.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de navarra."
+        },
+        {
+          "nombre": "Gastos de personal",
+          "importe": 2031616740.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de navarra."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 1121653420.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de navarra."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 458269760.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de navarra."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 369131440.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de navarra."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 363760000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de navarra."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 59102770.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de navarra."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 51385150.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de navarra."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 20814320.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de navarra."
+        }
+      ]
+    },
+    {
+      "nombre": "cantabria",
+      "importe": 3956133920.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 1401574810.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de cantabria."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 848353370.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de cantabria."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 685910570.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de cantabria."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 383000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de cantabria."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 313188630.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de cantabria."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 241030790.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de cantabria."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 65468750.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de cantabria."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 17207000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de cantabria."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 400000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de cantabria."
+        }
+      ]
+    },
+    {
+      "nombre": "la-rioja",
+      "importe": 2294009590.0,
+      "hijos": [
+        {
+          "nombre": "Gastos de personal",
+          "importe": 725170100.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos de personal' dentro de la-rioja."
+        },
+        {
+          "nombre": "Transferencias corrientes",
+          "importe": 475832990.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias corrientes' dentro de la-rioja."
+        },
+        {
+          "nombre": "Gastos corrientes en bienes y servicios",
+          "importe": 436311510.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos corrientes en bienes y servicios' dentro de la-rioja."
+        },
+        {
+          "nombre": "Transferencias de capital",
+          "importe": 237130330.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias de capital' dentro de la-rioja."
+        },
+        {
+          "nombre": "Pasivos financieros",
+          "importe": 200964150.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pasivos financieros' dentro de la-rioja."
+        },
+        {
+          "nombre": "Inversiones reales",
+          "importe": 184088920.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones reales' dentro de la-rioja."
+        },
+        {
+          "nombre": "Gastos financieros",
+          "importe": 29999570.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos financieros' dentro de la-rioja."
+        },
+        {
+          "nombre": "Activos financieros",
+          "importe": 4482020.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Activos financieros' dentro de la-rioja."
+        },
+        {
+          "nombre": "Fondo de contingencia y otros imprevistos",
+          "importe": 30000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fondo de contingencia y otros imprevistos' dentro de la-rioja."
+        }
+      ]
+    }
+  ]
+}

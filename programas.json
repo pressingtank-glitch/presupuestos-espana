@@ -1,0 +1,1707 @@
+{
+  "nombre": "Datos Oficiales (programas.csv)",
+  "hijos": [
+    {
+      "nombre": "inclusion",
+      "importe": 48565876292.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 47017442610.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de inclusion."
+        },
+        {
+          "nombre": "Acciones en favor de los inmigrantes",
+          "importe": 1273858451.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Acciones en favor de los inmigrantes' dentro de inclusion."
+        },
+        {
+          "nombre": "C22.I05 Incremento de la capacidad y eficiencia del sistema de acogida de solicitantes de asilo",
+          "importe": 109758810.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C22.I05 Incremento de la capacidad y eficiencia del sistema de acogida de solicitantes de asilo' dentro de inclusion."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de la Inclusión, de la Seguridad Social y de la Migración",
+          "importe": 63070005.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de la Inclusión, de la Seguridad Social y de la Migración' dentro de inclusion."
+        },
+        {
+          "nombre": "Acciones en favor de los emigrantes",
+          "importe": 60538455.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Acciones en favor de los emigrantes' dentro de inclusion."
+        },
+        {
+          "nombre": "C23.I07 Fomento del crecimiento inclusivo mediante la vinculación de las políticas de inclusión soci",
+          "importe": 17301840.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I07 Fomento del crecimiento inclusivo mediante la vinculación de las políticas de inclusión soci' dentro de inclusion."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Gestión y Adm",
+          "importe": 8740563.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Gestión y Adm' dentro de inclusion."
+        },
+        {
+          "nombre": "Análisis y definición de objetivos y políticas de Inclusión",
+          "importe": 7224181.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Análisis y definición de objetivos y políticas de Inclusión' dentro de inclusion."
+        },
+        {
+          "nombre": "Gestión de pensiones de Clases Pasivas",
+          "importe": 5879955.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gestión de pensiones de Clases Pasivas' dentro de inclusion."
+        },
+        {
+          "nombre": "Pensiones no contributivas y prestaciones asistenciales",
+          "importe": 2061422.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Pensiones no contributivas y prestaciones asistenciales' dentro de inclusion."
+        }
+      ]
+    },
+    {
+      "nombre": "defensa",
+      "importe": 23010170913.0,
+      "hijos": [
+        {
+          "nombre": "Programas especiales de modernización",
+          "importe": 8292218640.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Programas especiales de modernización' dentro de defensa."
+        },
+        {
+          "nombre": "Gastos Operativos de las Fuerzas Armadas",
+          "importe": 4526771144.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gastos Operativos de las Fuerzas Armadas' dentro de defensa."
+        },
+        {
+          "nombre": "Administración y Servicios Generales de Defensa",
+          "importe": 3745802758.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Administración y Servicios Generales de Defensa' dentro de defensa."
+        },
+        {
+          "nombre": "Modernización de las Fuerzas Armadas",
+          "importe": 2220521299.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Modernización de las Fuerzas Armadas' dentro de defensa."
+        },
+        {
+          "nombre": "Apoyo Logístico",
+          "importe": 1722699645.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Apoyo Logístico' dentro de defensa."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 833027029.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de defensa."
+        },
+        {
+          "nombre": "Formación del Personal de las Fuerzas Armadas",
+          "importe": 668392536.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Formación del Personal de las Fuerzas Armadas' dentro de defensa."
+        },
+        {
+          "nombre": "Personal en reserva",
+          "importe": 580510850.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Personal en reserva' dentro de defensa."
+        },
+        {
+          "nombre": "Asistencia hospitalaria en las Fuerzas Armadas",
+          "importe": 287305448.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Asistencia hospitalaria en las Fuerzas Armadas' dentro de defensa."
+        },
+        {
+          "nombre": "Investigación y estudios de las Fuerzas Armadas",
+          "importe": 38020056.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y estudios de las Fuerzas Armadas' dentro de defensa."
+        },
+        {
+          "nombre": "C15.I06 Despliegue del 5G: redes, cambio tecnológico e innovación",
+          "importe": 32247576.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I06 Despliegue del 5G: redes, cambio tecnológico e innovación' dentro de defensa."
+        },
+        {
+          "nombre": "C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO",
+          "importe": 21163519.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO' dentro de defensa."
+        },
+        {
+          "nombre": "C15.I05 Despliegue de infraestructuras digitales transfronterizas. I+D+i+Digitalización",
+          "importe": 18876229.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I05 Despliegue de infraestructuras digitales transfronterizas. I+D+i+Digitalización' dentro de defensa."
+        },
+        {
+          "nombre": "Protección y mejora del medio natural",
+          "importe": 7056689.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección y mejora del medio natural' dentro de defensa."
+        },
+        {
+          "nombre": "C19.I03 Competencias digitales para el empleo. I+D+i+Digitalización",
+          "importe": 4389644.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I03 Competencias digitales para el empleo. I+D+i+Digitalización' dentro de defensa."
+        },
+        {
+          "nombre": "C23.I01 Empleo Joven",
+          "importe": 4034037.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I01 Empleo Joven' dentro de defensa."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 3016835.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de defensa."
+        },
+        {
+          "nombre": "C15.I02 Refuerzo de conectividad en centros de referencia, motores socioeconómicos y proyectos tract",
+          "importe": 2374719.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I02 Refuerzo de conectividad en centros de referencia, motores socioeconómicos y proyectos tract' dentro de defensa."
+        },
+        {
+          "nombre": "C04.I04 Gestión forestal sostenible",
+          "importe": 1104785.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C04.I04 Gestión forestal sostenible' dentro de defensa."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Defensa",
+          "importe": 420382.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Defensa' dentro de defensa."
+        },
+        {
+          "nombre": "C19.I03 Competencias digitales para el empleo. Defensa",
+          "importe": 154963.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I03 Competencias digitales para el empleo. Defensa' dentro de defensa."
+        },
+        {
+          "nombre": "Control interno y Contabilidad Pública",
+          "importe": 62130.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Control interno y Contabilidad Pública' dentro de defensa."
+        }
+      ]
+    },
+    {
+      "nombre": "transportes",
+      "importe": 11635777044.0,
+      "hijos": [
+        {
+          "nombre": "Subvenciones y apoyo al transporte terrestre",
+          "importe": 3006975838.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Subvenciones y apoyo al transporte terrestre' dentro de transportes."
+        },
+        {
+          "nombre": "Conservación y explotación de carreteras",
+          "importe": 1835314131.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Conservación y explotación de carreteras' dentro de transportes."
+        },
+        {
+          "nombre": "Creación de infraestructura de carreteras",
+          "importe": 1079573993.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Creación de infraestructura de carreteras' dentro de transportes."
+        },
+        {
+          "nombre": "Infraestructura del transporte ferroviario",
+          "importe": 1067599312.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Infraestructura del transporte ferroviario' dentro de transportes."
+        },
+        {
+          "nombre": "Subvenciones y apoyo al transporte aéreo",
+          "importe": 964908662.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Subvenciones y apoyo al transporte aéreo' dentro de transportes."
+        },
+        {
+          "nombre": "C06.I01 Red nacional de transporte: Corredores europeos.",
+          "importe": 847661460.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C06.I01 Red nacional de transporte: Corredores europeos.' dentro de transportes."
+        },
+        {
+          "nombre": "C06.I02 Red Transeuropea de Transporte. Otras actuaciones. Infraestructuras y Ecosistemas Resiliente",
+          "importe": 715002234.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C06.I02 Red Transeuropea de Transporte. Otras actuaciones. Infraestructuras y Ecosistemas Resiliente' dentro de transportes."
+        },
+        {
+          "nombre": "Subvenciones y apoyo al transporte marítimo",
+          "importe": 425081716.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Subvenciones y apoyo al transporte marítimo' dentro de transportes."
+        },
+        {
+          "nombre": "C06.I04 Programa de apoyo para un transporte sostenible y digital",
+          "importe": 359763431.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C06.I04 Programa de apoyo para un transporte sostenible y digital' dentro de transportes."
+        },
+        {
+          "nombre": "Salvamento y lucha contra la contaminación en la mar",
+          "importe": 235392000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Salvamento y lucha contra la contaminación en la mar' dentro de transportes."
+        },
+        {
+          "nombre": "C01.I03 Actuaciones de mejora de la calidad y fiabilidad en el servicio de Cercanías.",
+          "importe": 169133760.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C01.I03 Actuaciones de mejora de la calidad y fiabilidad en el servicio de Cercanías.' dentro de transportes."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Transportes y Movilidad Sostenible",
+          "importe": 162237205.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Transportes y Movilidad Sostenible' dentro de transportes."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 144672473.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de transportes."
+        },
+        {
+          "nombre": "C01.I01 Zonas de bajas emisiones y transformación del transporte urbano y metropolitano. Infraestruc",
+          "importe": 128096179.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C01.I01 Zonas de bajas emisiones y transformación del transporte urbano y metropolitano. Infraestruc' dentro de transportes."
+        },
+        {
+          "nombre": "C06.I03 Intermodalidad y logística",
+          "importe": 98093929.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C06.I03 Intermodalidad y logística' dentro de transportes."
+        },
+        {
+          "nombre": "C32.I01 MOVILIDAD E INFRAESTRUCTURAS VERDES Y SOSTENIBLES",
+          "importe": 97424281.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C32.I01 MOVILIDAD E INFRAESTRUCTURAS VERDES Y SOSTENIBLES' dentro de transportes."
+        },
+        {
+          "nombre": "Subvenciones al transporte extrapeninsular de mercancías",
+          "importe": 84279240.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Subvenciones al transporte extrapeninsular de mercancías' dentro de transportes."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 77989777.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de transportes."
+        },
+        {
+          "nombre": "Regulación y seguridad del tráfico marítimo",
+          "importe": 38641242.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Regulación y seguridad del tráfico marítimo' dentro de transportes."
+        },
+        {
+          "nombre": "Desarrollo y aplicación de la información geográfica española",
+          "importe": 34103541.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Desarrollo y aplicación de la información geográfica española' dentro de transportes."
+        },
+        {
+          "nombre": "Ordenación e inspección del transporte terrestre",
+          "importe": 25024209.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Ordenación e inspección del transporte terrestre' dentro de transportes."
+        },
+        {
+          "nombre": "Investigación y desarrollo de la Sociedad de la Información",
+          "importe": 13952384.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo de la Sociedad de la Información' dentro de transportes."
+        },
+        {
+          "nombre": "Regulación y supervisión de la aviación civil",
+          "importe": 10486392.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Regulación y supervisión de la aviación civil' dentro de transportes."
+        },
+        {
+          "nombre": "C19.I03 Competencias digitales para el empleo. Transportes y Movilidad.",
+          "importe": 3698512.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I03 Competencias digitales para el empleo. Transportes y Movilidad.' dentro de transportes."
+        },
+        {
+          "nombre": "C01.I01 Zonas de bajas emisiones y transformación del transporte urbano y metropolitano. I+D+i+Digit",
+          "importe": 2894885.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C01.I01 Zonas de bajas emisiones y transformación del transporte urbano y metropolitano. I+D+i+Digit' dentro de transportes."
+        },
+        {
+          "nombre": "C04.I01 DIGITALIZACIÓN Y CONOCIMIENTOS DEL PATRIMONIO NATURAL",
+          "importe": 2621933.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C04.I01 DIGITALIZACIÓN Y CONOCIMIENTOS DEL PATRIMONIO NATURAL' dentro de transportes."
+        },
+        {
+          "nombre": "C06.I02 Red Transeuropea de Transporte. Otras actuaciones. I+D+i+Digitalización",
+          "importe": 1838995.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C06.I02 Red Transeuropea de Transporte. Otras actuaciones. I+D+i+Digitalización' dentro de transportes."
+        },
+        {
+          "nombre": "Comisión de Investigación de Accidentes e Incidentes de Aviación Civil",
+          "importe": 1791000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Comisión de Investigación de Accidentes e Incidentes de Aviación Civil' dentro de transportes."
+        },
+        {
+          "nombre": "Comisión de Investigación de Accidentes Ferroviarios",
+          "importe": 775150.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Comisión de Investigación de Accidentes Ferroviarios' dentro de transportes."
+        },
+        {
+          "nombre": "Comisión de Investigación de Accidentes e Incidentes Marítimos",
+          "importe": 749180.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Comisión de Investigación de Accidentes e Incidentes Marítimos' dentro de transportes."
+        }
+      ]
+    },
+    {
+      "nombre": "interior",
+      "importe": 11416559695.0,
+      "hijos": [
+        {
+          "nombre": "Seguridad ciudadana",
+          "importe": 8126208539.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Seguridad ciudadana' dentro de interior."
+        },
+        {
+          "nombre": "Centros e Instituciones Penitenciarias",
+          "importe": 1450148661.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Centros e Instituciones Penitenciarias' dentro de interior."
+        },
+        {
+          "nombre": "Elecciones y Partidos Políticos",
+          "importe": 461671369.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Elecciones y Partidos Políticos' dentro de interior."
+        },
+        {
+          "nombre": "Fuerzas y Cuerpos en reserva",
+          "importe": 347513059.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fuerzas y Cuerpos en reserva' dentro de interior."
+        },
+        {
+          "nombre": "Protección Civil",
+          "importe": 227190440.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección Civil' dentro de interior."
+        },
+        {
+          "nombre": "Formación de Fuerzas y Cuerpos de Seguridad del Estado",
+          "importe": 201444997.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Formación de Fuerzas y Cuerpos de Seguridad del Estado' dentro de interior."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 191067763.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de interior."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Seguridad y Protección Civil",
+          "importe": 139064758.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Seguridad y Protección Civil' dentro de interior."
+        },
+        {
+          "nombre": "Actuaciones policiales en materia de droga",
+          "importe": 129999514.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Actuaciones policiales en materia de droga' dentro de interior."
+        },
+        {
+          "nombre": "C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO",
+          "importe": 107504565.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO' dentro de interior."
+        },
+        {
+          "nombre": "Derecho de asilo y apátridas",
+          "importe": 21433759.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Derecho de asilo y apátridas' dentro de interior."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 6146300.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de interior."
+        },
+        {
+          "nombre": "C15.I06 Despliegue del 5G: redes, cambio tecnológico e innovación",
+          "importe": 3311188.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I06 Despliegue del 5G: redes, cambio tecnológico e innovación' dentro de interior."
+        },
+        {
+          "nombre": "C19.I03 Competencias digitales para el empleo. Seguridad Ciudadana e Instituciones Penitenciarias",
+          "importe": 2804170.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I03 Competencias digitales para el empleo. Seguridad Ciudadana e Instituciones Penitenciarias' dentro de interior."
+        },
+        {
+          "nombre": "C23.I01 Empleo Joven",
+          "importe": 650821.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I01 Empleo Joven' dentro de interior."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Seguridad Ciu",
+          "importe": 399792.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Seguridad Ciu' dentro de interior."
+        }
+      ]
+    },
+    {
+      "nombre": "transicion-ecologica",
+      "importe": 7951314869.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 5065983379.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Normativa y desarrollo energético",
+          "importe": 740293679.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Normativa y desarrollo energético' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Protección y mejora del medio natural",
+          "importe": 460540351.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección y mejora del medio natural' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C31.I04 INFRAESTRUCTURAS ELÉCTRICAS",
+          "importe": 421000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C31.I04 INFRAESTRUCTURAS ELÉCTRICAS' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Gestión e infraestructuras del agua",
+          "importe": 336437358.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gestión e infraestructuras del agua' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Calidad del agua",
+          "importe": 184648454.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Calidad del agua' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales para la Transición Ecológica y el Reto Demográfico",
+          "importe": 183801068.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales para la Transición Ecológica y el Reto Demográfico' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Actuación en la costa",
+          "importe": 104927907.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Actuación en la costa' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO",
+          "importe": 88300000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Reto demográfico y lucha contra la despoblación",
+          "importe": 71892692.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Reto demográfico y lucha contra la despoblación' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C12.I03 Plan de apoyo a la implementación de la normativa de residuos y al fomento de la economía ci",
+          "importe": 62437500.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C12.I03 Plan de apoyo a la implementación de la normativa de residuos y al fomento de la economía ci' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C04.I03 Restauración de ecosistemas e infraestructura verde",
+          "importe": 57695727.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C04.I03 Restauración de ecosistemas e infraestructura verde' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C04.I02 Conservación de la biodiversidad terrestre marina",
+          "importe": 46007624.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C04.I02 Conservación de la biodiversidad terrestre marina' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C04.I04 Gestión forestal sostenible",
+          "importe": 26752508.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C04.I04 Gestión forestal sostenible' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Protección y mejora del medio ambiente",
+          "importe": 25512539.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección y mejora del medio ambiente' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Actuaciones para la prevención de la contaminación y el cambio climático",
+          "importe": 24990876.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Actuaciones para la prevención de la contaminación y el cambio climático' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Normativa y ordenación territorial de los recursos hídricos",
+          "importe": 11930497.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Normativa y ordenación territorial de los recursos hídricos' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Explotación minera",
+          "importe": 10407767.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Explotación minera' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C32.I02 RESTAURACIÓN DE INFRAESTRUCTURAS HÍDRICAS, MEDIOAMBIENTALES Y AGRÍCOLAS",
+          "importe": 9857611.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C32.I02 RESTAURACIÓN DE INFRAESTRUCTURAS HÍDRICAS, MEDIOAMBIENTALES Y AGRÍCOLAS' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C04.I01 DIGITALIZACIÓN Y CONOCIMIENTOS DEL PATRIMONIO NATURAL",
+          "importe": 8663814.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C04.I01 DIGITALIZACIÓN Y CONOCIMIENTOS DEL PATRIMONIO NATURAL' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C19.I01 Competencias digitales transversales. Transición Ecológica",
+          "importe": 5375487.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I01 Competencias digitales transversales. Transición Ecológica' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 3851581.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de transicion-ecologica."
+        },
+        {
+          "nombre": "C23.I01 Empleo Joven",
+          "importe": 6450.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I01 Empleo Joven' dentro de transicion-ecologica."
+        }
+      ]
+    },
+    {
+      "nombre": "derechos-sociales",
+      "importe": 7001032882.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 6094225322.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Otros servicios sociales del Estado",
+          "importe": 802987049.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Otros servicios sociales del Estado' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Derechos Sociales y Agenda 2030",
+          "importe": 31887952.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Derechos Sociales y Agenda 2030' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Agenda 2030",
+          "importe": 24868227.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Agenda 2030' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Protección y promoción de los derechos de los consumidores y usuarios",
+          "importe": 18141410.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección y promoción de los derechos de los consumidores y usuarios' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Regulación del juego",
+          "importe": 13098385.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Regulación del juego' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Derechos de los animales",
+          "importe": 8014510.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Derechos de los animales' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "C22.I01 Plan de apoyos y cuidados de larga duración: desinstitucionalización, equipamientos y tecnol",
+          "importe": 3275841.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C22.I01 Plan de apoyos y cuidados de larga duración: desinstitucionalización, equipamientos y tecnol' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Atención a la infancia y a las familias",
+          "importe": 3088548.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Atención a la infancia y a las familias' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Consumo",
+          "importe": 1192481.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Consumo' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Otras Actuaci",
+          "importe": 245897.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Otras Actuaci' dentro de derechos-sociales."
+        },
+        {
+          "nombre": "C22.I03 Plan España País Accesible.",
+          "importe": 7260.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C22.I03 Plan España País Accesible.' dentro de derechos-sociales."
+        }
+      ]
+    },
+    {
+      "nombre": "economia",
+      "importe": 5366414627.0,
+      "hijos": [
+        {
+          "nombre": "C13.I14 INYECCIÓN DE CAPITAL EN EL ICO",
+          "importe": 2800000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I14 INYECCIÓN DE CAPITAL EN EL ICO' dentro de economia."
+        },
+        {
+          "nombre": "Gestión de la Deuda y de la Tesorería del Estado",
+          "importe": 1562627520.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gestión de la Deuda y de la Tesorería del Estado' dentro de economia."
+        },
+        {
+          "nombre": "Relaciones con Instituciones Financieras Multilaterales",
+          "importe": 383523183.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Relaciones con Instituciones Financieras Multilaterales' dentro de economia."
+        },
+        {
+          "nombre": "Promoción comercial e internacionalización de la empresa",
+          "importe": 256779030.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Promoción comercial e internacionalización de la empresa' dentro de economia."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 221546168.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de economia."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Economía, Comercio y Empresa",
+          "importe": 63035560.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Economía, Comercio y Empresa' dentro de economia."
+        },
+        {
+          "nombre": "Previsión y política económica",
+          "importe": 23920077.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Previsión y política económica' dentro de economia."
+        },
+        {
+          "nombre": "Ordenación y modernización de las estructuras comerciales",
+          "importe": 22424095.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Ordenación y modernización de las estructuras comerciales' dentro de economia."
+        },
+        {
+          "nombre": "Dirección, control y gestión de seguros",
+          "importe": 21430305.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección, control y gestión de seguros' dentro de economia."
+        },
+        {
+          "nombre": "Ordenación del comercio exterior",
+          "importe": 8607484.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Ordenación del comercio exterior' dentro de economia."
+        },
+        {
+          "nombre": "C13.I04 Apoyo al Comercio",
+          "importe": 634760.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I04 Apoyo al Comercio' dentro de economia."
+        },
+        {
+          "nombre": "C14.I04 Actuaciones especiales en el ámbito de la competitividad.",
+          "importe": 548238.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C14.I04 Actuaciones especiales en el ámbito de la competitividad.' dentro de economia."
+        },
+        {
+          "nombre": "C13.I05 Internacionalización. PYMES",
+          "importe": 501304.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I05 Internacionalización. PYMES' dentro de economia."
+        },
+        {
+          "nombre": "C23.I01 Empleo Joven",
+          "importe": 469071.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I01 Empleo Joven' dentro de economia."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 367832.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de economia."
+        }
+      ]
+    },
+    {
+      "nombre": "agricultura",
+      "importe": 5173667164.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 3211336504.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de agricultura."
+        },
+        {
+          "nombre": "Gestión de recursos hídricos para el regadío, caminos naturales y otras infraestructuras rurales",
+          "importe": 660143152.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gestión de recursos hídricos para el regadío, caminos naturales y otras infraestructuras rurales' dentro de agricultura."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Agricultura, Pesca y Alimentación",
+          "importe": 574424046.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Agricultura, Pesca y Alimentación' dentro de agricultura."
+        },
+        {
+          "nombre": "Desarrollo del medio rural",
+          "importe": 177899008.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Desarrollo del medio rural' dentro de agricultura."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 140083817.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de agricultura."
+        },
+        {
+          "nombre": "Mejora de estructuras y mercados pesqueros",
+          "importe": 119372973.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Mejora de estructuras y mercados pesqueros' dentro de agricultura."
+        },
+        {
+          "nombre": "Competitividad y calidad de la sanidad agraria",
+          "importe": 76107273.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Competitividad y calidad de la sanidad agraria' dentro de agricultura."
+        },
+        {
+          "nombre": "Competitividad y calidad de la producción y los mercados agrarios",
+          "importe": 60358098.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Competitividad y calidad de la producción y los mercados agrarios' dentro de agricultura."
+        },
+        {
+          "nombre": "C32.I02 RESTAURACIÓN DE INFRAESTRUCTURAS HÍDRICAS, MEDIOAMBIENTALES Y AGRÍCOLAS: RECUPERACIÓN DEL PO",
+          "importe": 51903863.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C32.I02 RESTAURACIÓN DE INFRAESTRUCTURAS HÍDRICAS, MEDIOAMBIENTALES Y AGRÍCOLAS: RECUPERACIÓN DEL PO' dentro de agricultura."
+        },
+        {
+          "nombre": "Competitividad industria agroalimentaria y calidad alimentaria",
+          "importe": 34965196.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Competitividad industria agroalimentaria y calidad alimentaria' dentro de agricultura."
+        },
+        {
+          "nombre": "Protección de los recursos pesqueros y desarrollo sostenible",
+          "importe": 24158873.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección de los recursos pesqueros y desarrollo sostenible' dentro de agricultura."
+        },
+        {
+          "nombre": "C03.I02 Plan de Impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (I):",
+          "importe": 23867497.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C03.I02 Plan de Impulso de la sostenibilidad y competitividad de la agricultura y la ganadería (I):' dentro de agricultura."
+        },
+        {
+          "nombre": "C12.I02 Programa de impulso de la Competitividad y Sostenibilidad Industrial. I+D+i+Digitalización",
+          "importe": 9055900.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C12.I02 Programa de impulso de la Competitividad y Sostenibilidad Industrial. I+D+i+Digitalización' dentro de agricultura."
+        },
+        {
+          "nombre": "Regulación de los mercados agrarios",
+          "importe": 8272948.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Regulación de los mercados agrarios' dentro de agricultura."
+        },
+        {
+          "nombre": "C03.I05 Estrategia de Digitalización del sector Agroalimentario y Forestal y del Medio Rural: Desarr",
+          "importe": 1646941.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C03.I05 Estrategia de Digitalización del sector Agroalimentario y Forestal y del Medio Rural: Desarr' dentro de agricultura."
+        },
+        {
+          "nombre": "C03.I09 Plan de impulso a la sostenibilidad, investigación, innovación y digitalización del sector p",
+          "importe": 69575.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C03.I09 Plan de impulso a la sostenibilidad, investigación, innovación y digitalización del sector p' dentro de agricultura."
+        },
+        {
+          "nombre": "Previsión de riesgos en las producciones agrarias y pesqueras",
+          "importe": 1500.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Previsión de riesgos en las producciones agrarias y pesqueras' dentro de agricultura."
+        }
+      ]
+    },
+    {
+      "nombre": "educacion",
+      "importe": 5065345414.0,
+      "hijos": [
+        {
+          "nombre": "Becas y ayudas a estudiantes",
+          "importe": 2623790750.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Becas y ayudas a estudiantes' dentro de educacion."
+        },
+        {
+          "nombre": "Formación Profesional para el Empleo",
+          "importe": 1171278060.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Formación Profesional para el Empleo' dentro de educacion."
+        },
+        {
+          "nombre": "Inversiones en centros educativos y otras actividades educativas",
+          "importe": 388281592.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Inversiones en centros educativos y otras actividades educativas' dentro de educacion."
+        },
+        {
+          "nombre": "Educación Infantil y Primaria",
+          "importe": 213264770.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Educación Infantil y Primaria' dentro de educacion."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 195897932.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de educacion."
+        },
+        {
+          "nombre": "Educación Secundaria, Formación Profesional y Escuelas Oficiales de Idiomas",
+          "importe": 181210185.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Educación Secundaria, Formación Profesional y Escuelas Oficiales de Idiomas' dentro de educacion."
+        },
+        {
+          "nombre": "Educación en el exterior",
+          "importe": 115780361.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Educación en el exterior' dentro de educacion."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Educación, Formación Profesional y Deportes",
+          "importe": 73502265.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Educación, Formación Profesional y Deportes' dentro de educacion."
+        },
+        {
+          "nombre": "C19.I01 Competencias digitales transversales. Educación",
+          "importe": 40496836.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I01 Competencias digitales transversales. Educación' dentro de educacion."
+        },
+        {
+          "nombre": "C19.I02 Transformación Digital de la Educación. Educación",
+          "importe": 39206255.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I02 Transformación Digital de la Educación. Educación' dentro de educacion."
+        },
+        {
+          "nombre": "Cooperación, promoción y difusión educativa en el exterior",
+          "importe": 10834370.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Cooperación, promoción y difusión educativa en el exterior' dentro de educacion."
+        },
+        {
+          "nombre": "Enseñanzas artísticas",
+          "importe": 5071734.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Enseñanzas artísticas' dentro de educacion."
+        },
+        {
+          "nombre": "Educación compensatoria",
+          "importe": 4693357.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Educación compensatoria' dentro de educacion."
+        },
+        {
+          "nombre": "Formación permanente del profesorado de Educación",
+          "importe": 948040.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Formación permanente del profesorado de Educación' dentro de educacion."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 586703.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de educacion."
+        },
+        {
+          "nombre": "C21.I01 Creación de plazas del Primer Ciclo de Educación Infantil de titularidad pública (prioritari",
+          "importe": 296614.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C21.I01 Creación de plazas del Primer Ciclo de Educación Infantil de titularidad pública (prioritari' dentro de educacion."
+        },
+        {
+          "nombre": "C20.I01 Reskilling y upskilling de la población activa ligado a cualificaciones profesionales. Fomen",
+          "importe": 139000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C20.I01 Reskilling y upskilling de la población activa ligado a cualificaciones profesionales. Fomen' dentro de educacion."
+        },
+        {
+          "nombre": "C20.R01 Plan de modernización de la Formación Profesional",
+          "importe": 52503.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C20.R01 Plan de modernización de la Formación Profesional' dentro de educacion."
+        },
+        {
+          "nombre": "C20.I03 Innovación e internacionalización de la formación profesional",
+          "importe": 10100.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C20.I03 Innovación e internacionalización de la formación profesional' dentro de educacion."
+        },
+        {
+          "nombre": "C21.I02 Programa de Orientación, Avance y Enriquecimiento Educativo en centros de especial complejid",
+          "importe": 3987.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C21.I02 Programa de Orientación, Avance y Enriquecimiento Educativo en centros de especial complejid' dentro de educacion."
+        }
+      ]
+    },
+    {
+      "nombre": "hacienda",
+      "importe": 4658218062.0,
+      "hijos": [
+        {
+          "nombre": "Dirección y Servicios Generales de Hacienda y Función Pública",
+          "importe": 2248979845.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Hacienda y Función Pública' dentro de hacienda."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 1814114838.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de hacienda."
+        },
+        {
+          "nombre": "Política presupuestaria",
+          "importe": 123975101.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Política presupuestaria' dentro de hacienda."
+        },
+        {
+          "nombre": "Gestión del catastro inmobiliario",
+          "importe": 115313656.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gestión del catastro inmobiliario' dentro de hacienda."
+        },
+        {
+          "nombre": "Incentivos regionales a la localización industrial",
+          "importe": 114112026.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Incentivos regionales a la localización industrial' dentro de hacienda."
+        },
+        {
+          "nombre": "Control interno y Contabilidad Pública",
+          "importe": 106832648.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Control interno y Contabilidad Pública' dentro de hacienda."
+        },
+        {
+          "nombre": "Gestión del Patrimonio del Estado",
+          "importe": 54183923.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Gestión del Patrimonio del Estado' dentro de hacienda."
+        },
+        {
+          "nombre": "Resolución de reclamaciones económico-administrativas",
+          "importe": 34804610.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Resolución de reclamaciones económico-administrativas' dentro de hacienda."
+        },
+        {
+          "nombre": "Investigación y desarrollo de la Sociedad de la Información",
+          "importe": 15749565.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo de la Sociedad de la Información' dentro de hacienda."
+        },
+        {
+          "nombre": "Coordinación y relaciones financieras con los Entes Territoriales",
+          "importe": 10947791.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Coordinación y relaciones financieras con los Entes Territoriales' dentro de hacienda."
+        },
+        {
+          "nombre": "Conservación y restauración de bienes culturales",
+          "importe": 9145971.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Conservación y restauración de bienes culturales' dentro de hacienda."
+        },
+        {
+          "nombre": "Política tributaria",
+          "importe": 6874560.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Política tributaria' dentro de hacienda."
+        },
+        {
+          "nombre": "C11.I01 Modernización de la Administración General del Estado. I+D+i+Digitalización",
+          "importe": 3022898.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I01 Modernización de la Administración General del Estado. I+D+i+Digitalización' dentro de hacienda."
+        },
+        {
+          "nombre": "C11.I05 Transformación de la Administración para la Ejecución del PRTR. Administración Financiera y",
+          "importe": 160630.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I05 Transformación de la Administración para la Ejecución del PRTR. Administración Financiera y' dentro de hacienda."
+        }
+      ]
+    },
+    {
+      "nombre": "ciencia-innovacion-universidades",
+      "importe": 3931172889.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 2546631056.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de ciencia-innovacion-universidades."
+        },
+        {
+          "nombre": "Investigación y desarrollo tecnológico-industrial",
+          "importe": 431820439.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo tecnológico-industrial' dentro de ciencia-innovacion-universidades."
+        },
+        {
+          "nombre": "Fomento y coordinación de la investigación científica y técnica",
+          "importe": 401221534.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fomento y coordinación de la investigación científica y técnica' dentro de ciencia-innovacion-universidades."
+        },
+        {
+          "nombre": "Enseñanzas universitarias",
+          "importe": 312266073.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Enseñanzas universitarias' dentro de ciencia-innovacion-universidades."
+        },
+        {
+          "nombre": "Investigación científica",
+          "importe": 177577538.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación científica' dentro de ciencia-innovacion-universidades."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Ciencia, Innovación y Universidades",
+          "importe": 59711599.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Ciencia, Innovación y Universidades' dentro de ciencia-innovacion-universidades."
+        },
+        {
+          "nombre": "Becas y ayudas a estudiantes",
+          "importe": 1944650.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Becas y ayudas a estudiantes' dentro de ciencia-innovacion-universidades."
+        }
+      ]
+    },
+    {
+      "nombre": "presidencia-justicia",
+      "importe": 2974721555.0,
+      "hijos": [
+        {
+          "nombre": "Tribunales de Justicia y Ministerio Fiscal",
+          "importe": 2399876546.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Tribunales de Justicia y Ministerio Fiscal' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 139867398.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Asesoramiento y defensa de los intereses del Estado",
+          "importe": 98968867.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Asesoramiento y defensa de los intereses del Estado' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Cobertura informativa",
+          "importe": 98578121.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Cobertura informativa' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Presidencia del Gobierno",
+          "importe": 73000922.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Presidencia del Gobierno' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Justicia",
+          "importe": 67278334.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Justicia' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Relaciones con las Cortes Generales, Secretariado del Gobierno y apoyo a la Alta Dirección",
+          "importe": 45719094.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Relaciones con las Cortes Generales, Secretariado del Gobierno y apoyo a la Alta Dirección' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Registros vinculados con la Fe Pública",
+          "importe": 34675635.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Registros vinculados con la Fe Pública' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Apoyo a la gestión administrativa de la Jefatura del Estado",
+          "importe": 9886472.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Apoyo a la gestión administrativa de la Jefatura del Estado' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO",
+          "importe": 4296940.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Investigación y desarrollo de la Sociedad de la Información",
+          "importe": 1623925.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo de la Sociedad de la Información' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "C11.I02 PROYECTOS TRACTORES DE DIGITALIZACIÓN DE LA ADMINISTRACIÓN GENERAL DEL ESTADO. JUSTICIA",
+          "importe": 776457.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 PROYECTOS TRACTORES DE DIGITALIZACIÓN DE LA ADMINISTRACIÓN GENERAL DEL ESTADO. JUSTICIA' dentro de presidencia-justicia."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 172844.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de presidencia-justicia."
+        }
+      ]
+    },
+    {
+      "nombre": "politica-territorial",
+      "importe": 2827242116.0,
+      "hijos": [
+        {
+          "nombre": "Cooperación económica local del Estado",
+          "importe": 2206679514.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Cooperación económica local del Estado' dentro de politica-territorial."
+        },
+        {
+          "nombre": "Administración General del Estado en el Territorio",
+          "importe": 389941261.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Administración General del Estado en el Territorio' dentro de politica-territorial."
+        },
+        {
+          "nombre": "C11.I03 Transformación Digital y Modernización de las CCAA y EELL. Transferencias a otras AA.PP.",
+          "importe": 118352748.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I03 Transformación Digital y Modernización de las CCAA y EELL. Transferencias a otras AA.PP.' dentro de politica-territorial."
+        },
+        {
+          "nombre": "Memoria democrática",
+          "importe": 36647111.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Memoria democrática' dentro de politica-territorial."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Política Territorial y Memoria Democrática",
+          "importe": 30498559.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Política Territorial y Memoria Democrática' dentro de politica-territorial."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 23848996.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de politica-territorial."
+        },
+        {
+          "nombre": "Organización territorial del Estado y desarrollo de sus sistemas de colaboración",
+          "importe": 15156498.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Organización territorial del Estado y desarrollo de sus sistemas de colaboración' dentro de politica-territorial."
+        },
+        {
+          "nombre": "C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO",
+          "importe": 3748792.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO' dentro de politica-territorial."
+        },
+        {
+          "nombre": "C11.I03 Transformación Digital y Modernización de la AGE. Servicios de carácter general",
+          "importe": 2344897.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I03 Transformación Digital y Modernización de la AGE. Servicios de carácter general' dentro de politica-territorial."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 23740.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de politica-territorial."
+        }
+      ]
+    },
+    {
+      "nombre": "vivienda",
+      "importe": 2239800383.0,
+      "hijos": [
+        {
+          "nombre": "Promoción, administración y ayudas para rehabilitación y acceso a vivienda",
+          "importe": 1104929239.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Promoción, administración y ayudas para rehabilitación y acceso a vivienda' dentro de vivienda."
+        },
+        {
+          "nombre": "C02.I01 Programa de rehabilitación para la recuperación económica y social en entornos residenciales",
+          "importe": 900568161.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C02.I01 Programa de rehabilitación para la recuperación económica y social en entornos residenciales' dentro de vivienda."
+        },
+        {
+          "nombre": "C02.I02 Programa de construcción de viviendas en alquiler social en edificios energéticamente eficie",
+          "importe": 87236561.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C02.I02 Programa de construcción de viviendas en alquiler social en edificios energéticamente eficie' dentro de vivienda."
+        },
+        {
+          "nombre": "Ordenación y fomento de la edificación",
+          "importe": 50021284.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Ordenación y fomento de la edificación' dentro de vivienda."
+        },
+        {
+          "nombre": "INDUSTRIALIZACIÓN DE LA VIVIENDA",
+          "importe": 45000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'INDUSTRIALIZACIÓN DE LA VIVIENDA' dentro de vivienda."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Vivienda y Agenda Urbana",
+          "importe": 35877948.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Vivienda y Agenda Urbana' dentro de vivienda."
+        },
+        {
+          "nombre": "POLÍTICAS Y FONDOS EUROPEOS EN EL ÁMBITO RESIDENCIAL",
+          "importe": 5752345.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'POLÍTICAS Y FONDOS EUROPEOS EN EL ÁMBITO RESIDENCIAL' dentro de vivienda."
+        },
+        {
+          "nombre": "LA CASA DE LA ARQUITECTURA",
+          "importe": 4058550.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'LA CASA DE LA ARQUITECTURA' dentro de vivienda."
+        },
+        {
+          "nombre": "Urbanismo y política del suelo",
+          "importe": 2880697.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Urbanismo y política del suelo' dentro de vivienda."
+        },
+        {
+          "nombre": "GESTIÓN DE DATOS EN MATERIA DE PROGRAMACIÓN Y PLANIFICACIÓN ESTATAL DE LA VIVIENDA",
+          "importe": 1359199.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'GESTIÓN DE DATOS EN MATERIA DE PROGRAMACIÓN Y PLANIFICACIÓN ESTATAL DE LA VIVIENDA' dentro de vivienda."
+        },
+        {
+          "nombre": "INNOVACIÓN Y SOSTENIBILIDAD EN LA EDIFICACIÓN",
+          "importe": 1216399.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'INNOVACIÓN Y SOSTENIBILIDAD EN LA EDIFICACIÓN' dentro de vivienda."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 900000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de vivienda."
+        }
+      ]
+    },
+    {
+      "nombre": "asuntos-exteriores",
+      "importe": 1785301133.0,
+      "hijos": [
+        {
+          "nombre": "Acción del Estado en el exterior",
+          "importe": 921055232.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Acción del Estado en el exterior' dentro de asuntos-exteriores."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 688624079.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de asuntos-exteriores."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Asuntos Exteriores, Unión Europea y Cooperación",
+          "importe": 81901769.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Asuntos Exteriores, Unión Europea y Cooperación' dentro de asuntos-exteriores."
+        },
+        {
+          "nombre": "Cooperación para el desarrollo",
+          "importe": 66427577.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Cooperación para el desarrollo' dentro de asuntos-exteriores."
+        },
+        {
+          "nombre": "Acción Diplomática ante la Unión Europea",
+          "importe": 25532816.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Acción Diplomática ante la Unión Europea' dentro de asuntos-exteriores."
+        },
+        {
+          "nombre": "Investigación y desarrollo de la Sociedad de la Información",
+          "importe": 1759660.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo de la Sociedad de la Información' dentro de asuntos-exteriores."
+        }
+      ]
+    },
+    {
+      "nombre": "industria-turismo",
+      "importe": 1689673329.0,
+      "hijos": [
+        {
+          "nombre": "Desarrollo industrial",
+          "importe": 1020086758.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Desarrollo industrial' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C31.I06 PROGRAMA DE IMPULSO A LA COMPETITIVIDAD Y SOSTENIBILIDAD INDUSTRIAL",
+          "importe": 110000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C31.I06 PROGRAMA DE IMPULSO A LA COMPETITIVIDAD Y SOSTENIBILIDAD INDUSTRIAL' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 89859469.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C14.I04 Actuaciones especiales en el ámbito de la competitividad.",
+          "importe": 82598854.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C14.I04 Actuaciones especiales en el ámbito de la competitividad.' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Industria y Turismo",
+          "importe": 73621030.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Industria y Turismo' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Reconversión y reindustrialización",
+          "importe": 51551292.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Reconversión y reindustrialización' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C14.I02 Programa de digitalización e inteligencia para destinos y sector turístico. I+D+i+Digitaliza",
+          "importe": 41128581.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C14.I02 Programa de digitalización e inteligencia para destinos y sector turístico. I+D+i+Digitaliza' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Apoyo a la pequeña y mediana empresa",
+          "importe": 40126695.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Apoyo a la pequeña y mediana empresa' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Coordinación y promoción del turismo",
+          "importe": 38923350.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Coordinación y promoción del turismo' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C12.I04 PERTE CHIP. FORTALECIMIENTO DE LA CADENA DE VALOR DE LA INDUSTRIA DE LOS SEMICONDUCTORES",
+          "importe": 33559827.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C12.I04 PERTE CHIP. FORTALECIMIENTO DE LA CADENA DE VALOR DE LA INDUSTRIA DE LOS SEMICONDUCTORES' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C12.I02 Programa de impulso de la Competitividad y Sostenibilidad Industrial. I+D+i+Digitalización",
+          "importe": 33070675.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C12.I02 Programa de impulso de la Competitividad y Sostenibilidad Industrial. I+D+i+Digitalización' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Investigación y desarrollo tecnológico-industrial",
+          "importe": 17340000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo tecnológico-industrial' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C13.I02 Crecimiento. PYMES",
+          "importe": 13130000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I02 Crecimiento. PYMES' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C14.I02 Programa de digitalización e inteligencia para destinos y sector turístico. Comercio, Turism",
+          "importe": 9870091.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C14.I02 Programa de digitalización e inteligencia para destinos y sector turístico. Comercio, Turism' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C01.I02 Plan de incentivos a la instalación de puntos de recarga, a la adquisición de vehículos eléc",
+          "importe": 9299000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C01.I02 Plan de incentivos a la instalación de puntos de recarga, a la adquisición de vehículos eléc' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 7783187.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C31.I05 Ayudas del Programa de impulso a la competitividad y sostenibilidad industrial (en forma de",
+          "importe": 7110065.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C31.I05 Ayudas del Programa de impulso a la competitividad y sostenibilidad industrial (en forma de' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C13.I03 Digitalización e Innovación I. PYMES",
+          "importe": 4803870.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I03 Digitalización e Innovación I. PYMES' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Calidad y seguridad industrial",
+          "importe": 2975000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Calidad y seguridad industrial' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C14.I01 Transformación del modelo turístico hacia la sostenibilidad.",
+          "importe": 2290819.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C14.I01 Transformación del modelo turístico hacia la sostenibilidad.' dentro de industria-turismo."
+        },
+        {
+          "nombre": "C13.I01 Emprendimiento. PYMES",
+          "importe": 326787.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I01 Emprendimiento. PYMES' dentro de industria-turismo."
+        },
+        {
+          "nombre": "Publicaciones",
+          "importe": 217979.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Publicaciones' dentro de industria-turismo."
+        }
+      ]
+    },
+    {
+      "nombre": "sanidad",
+      "importe": 1411523144.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 459197632.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de sanidad."
+        },
+        {
+          "nombre": "Salud pública, sanidad exterior y calidad",
+          "importe": 441869882.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Salud pública, sanidad exterior y calidad' dentro de sanidad."
+        },
+        {
+          "nombre": "Prestaciones sanitarias y farmacia",
+          "importe": 294469989.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Prestaciones sanitarias y farmacia' dentro de sanidad."
+        },
+        {
+          "nombre": "Salud Digital, Información e Innovación del Sistema Nacional de Salud",
+          "importe": 83211239.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Salud Digital, Información e Innovación del Sistema Nacional de Salud' dentro de sanidad."
+        },
+        {
+          "nombre": "Plan Nacional sobre Drogas",
+          "importe": 59214685.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Plan Nacional sobre Drogas' dentro de sanidad."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Sanidad",
+          "importe": 36665793.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Sanidad' dentro de sanidad."
+        },
+        {
+          "nombre": "Políticas de Salud y Ordenación Profesional",
+          "importe": 19339430.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Políticas de Salud y Ordenación Profesional' dentro de sanidad."
+        },
+        {
+          "nombre": "C11.I03 Transformación Digital y Modernización de la AGE, CCAA y EELL. Sanidad",
+          "importe": 5122955.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I03 Transformación Digital y Modernización de la AGE, CCAA y EELL. Sanidad' dentro de sanidad."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Sanidad",
+          "importe": 5060238.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Sanidad' dentro de sanidad."
+        },
+        {
+          "nombre": "C18.I05 Plan para la racionalización del consumo de productos farmacéuticos y fomento de la sostenib",
+          "importe": 4475482.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C18.I05 Plan para la racionalización del consumo de productos farmacéuticos y fomento de la sostenib' dentro de sanidad."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 2661840.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de sanidad."
+        },
+        {
+          "nombre": "C18.I04 Formación de profesionales sanitarios y recursos para compartir conocimiento",
+          "importe": 233979.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C18.I04 Formación de profesionales sanitarios y recursos para compartir conocimiento' dentro de sanidad."
+        }
+      ]
+    },
+    {
+      "nombre": "transformacion-digital",
+      "importe": 1126436712.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 459312231.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C16.I01 Estrategia Nacional de IA",
+          "importe": 300000000.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C16.I01 Estrategia Nacional de IA' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C15.I08. PERTE Chip: Fortalecimiento del ecosistema científico y tecnológico. Incremento de las cap",
+          "importe": 129533686.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I08. PERTE Chip: Fortalecimiento del ecosistema científico y tecnológico. Incremento de las cap' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "Innovación tecnológica de las telecomunicaciones",
+          "importe": 49547979.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Innovación tecnológica de las telecomunicaciones' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Transformación Digital y de la Función Pública",
+          "importe": 48345311.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Transformación Digital y de la Función Pública' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "Ordenación y promoción de las telecomunicaciones y de la Sociedad de la Información",
+          "importe": 44281353.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Ordenación y promoción de las telecomunicaciones y de la Sociedad de la Información' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "Dirección y organización de la Administración Pública",
+          "importe": 30622167.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y organización de la Administración Pública' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C12.I01 Espacios de datos sectoriales (contribución a proyectos tractores de digitalización de los s",
+          "importe": 19520708.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C12.I01 Espacios de datos sectoriales (contribución a proyectos tractores de digitalización de los s' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "Investigación y desarrollo de la Sociedad de la Información",
+          "importe": 14243789.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Investigación y desarrollo de la Sociedad de la Información' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C18.I06 Data lake Sanitario",
+          "importe": 9615026.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C18.I06 Data lake Sanitario' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C13.I03 Digitalización e Innovación I. I+D+i+Digitalización",
+          "importe": 9557399.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C13.I03 Digitalización e Innovación I. I+D+i+Digitalización' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C15.I01 Favorecer la vertebración territorial mediante despliegue de redes: Extensión de la banda an",
+          "importe": 4149664.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I01 Favorecer la vertebración territorial mediante despliegue de redes: Extensión de la banda an' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C15.I05 Despliegue de infraestructuras digitales transfronterizas. I+D+i+Digitalización",
+          "importe": 4092997.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C15.I05 Despliegue de infraestructuras digitales transfronterizas. I+D+i+Digitalización' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C16.R01 Estrategia Nacional de IA",
+          "importe": 2956587.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C16.R01 Estrategia Nacional de IA' dentro de transformacion-digital."
+        },
+        {
+          "nombre": "C11.I03 Transformación Digital y Modernización de la AGE. Servicios de carácter general",
+          "importe": 657815.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I03 Transformación Digital y Modernización de la AGE. Servicios de carácter general' dentro de transformacion-digital."
+        }
+      ]
+    },
+    {
+      "nombre": "cultura",
+      "importe": 1057054626.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 468963003.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de cultura."
+        },
+        {
+          "nombre": "Promoción y cooperación cultural",
+          "importe": 254582914.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Promoción y cooperación cultural' dentro de cultura."
+        },
+        {
+          "nombre": "Museos",
+          "importe": 92790424.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Museos' dentro de cultura."
+        },
+        {
+          "nombre": "Música y danza",
+          "importe": 49505009.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Música y danza' dentro de cultura."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Cultura",
+          "importe": 41466506.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Cultura' dentro de cultura."
+        },
+        {
+          "nombre": "Conservación y restauración de bienes culturales",
+          "importe": 33707543.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Conservación y restauración de bienes culturales' dentro de cultura."
+        },
+        {
+          "nombre": "Archivos",
+          "importe": 29283936.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Archivos' dentro de cultura."
+        },
+        {
+          "nombre": "Promoción del libro y publicaciones culturales",
+          "importe": 18444506.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Promoción del libro y publicaciones culturales' dentro de cultura."
+        },
+        {
+          "nombre": "Protección del Patrimonio Histórico",
+          "importe": 18275183.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Protección del Patrimonio Histórico' dentro de cultura."
+        },
+        {
+          "nombre": "Teatro",
+          "importe": 16720842.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Teatro' dentro de cultura."
+        },
+        {
+          "nombre": "Bibliotecas",
+          "importe": 8702147.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Bibliotecas' dentro de cultura."
+        },
+        {
+          "nombre": "Cooperación, promoción y difusión cultural en el exterior",
+          "importe": 7329429.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Cooperación, promoción y difusión cultural en el exterior' dentro de cultura."
+        },
+        {
+          "nombre": "Fomento de las industrias culturales",
+          "importe": 6748037.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Fomento de las industrias culturales' dentro de cultura."
+        },
+        {
+          "nombre": "Exposiciones",
+          "importe": 5931390.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Exposiciones' dentro de cultura."
+        },
+        {
+          "nombre": "C24.I01 Impulso de la competitividad de las industrias culturales. Cultura",
+          "importe": 1357987.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C24.I01 Impulso de la competitividad de las industrias culturales. Cultura' dentro de cultura."
+        },
+        {
+          "nombre": "C14.I04 Actuaciones especiales en el ámbito de la competitividad.",
+          "importe": 1340851.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C14.I04 Actuaciones especiales en el ámbito de la competitividad.' dentro de cultura."
+        },
+        {
+          "nombre": "C24.I02 Dinamización de la cultura a lo largo del territorio",
+          "importe": 1239301.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C24.I02 Dinamización de la cultura a lo largo del territorio' dentro de cultura."
+        },
+        {
+          "nombre": "Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024",
+          "importe": 665618.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Contingencias asociadas a la Depresión Aislada en Niveles Altos (DANA) de 2024' dentro de cultura."
+        }
+      ]
+    },
+    {
+      "nombre": "trabajo",
+      "importe": 652417030.0,
+      "hijos": [
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 380637105.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de trabajo."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Trabajo y Economía Social",
+          "importe": 144326419.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Trabajo y Economía Social' dentro de trabajo."
+        },
+        {
+          "nombre": "C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO",
+          "importe": 42821538.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I04 PLAN DE TRANSICIÓN ENERGÉTICA EN LA ADMINISTRACIÓN GENERAL DEL ESTADO' dentro de trabajo."
+        },
+        {
+          "nombre": "Administración de las relaciones laborales y condiciones de trabajo",
+          "importe": 39519778.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Administración de las relaciones laborales y condiciones de trabajo' dentro de trabajo."
+        },
+        {
+          "nombre": "C23.I06 Plan integral de impulso a la Economía Social para la generación de un tejido económico incl",
+          "importe": 24144109.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I06 Plan integral de impulso a la Economía Social para la generación de un tejido económico incl' dentro de trabajo."
+        },
+        {
+          "nombre": "Desarrollo de la economía social y de la responsabilidad social de las empresas",
+          "importe": 11289696.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Desarrollo de la economía social y de la responsabilidad social de las empresas' dentro de trabajo."
+        },
+        {
+          "nombre": "Desarrollo del trabajo autónomo",
+          "importe": 6837160.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Desarrollo del trabajo autónomo' dentro de trabajo."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Gestión y Adm",
+          "importe": 1405088.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Gestión y Adm' dentro de trabajo."
+        },
+        {
+          "nombre": "Cooperación para el desarrollo",
+          "importe": 1205738.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Cooperación para el desarrollo' dentro de trabajo."
+        },
+        {
+          "nombre": "C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Fomento del E",
+          "importe": 230399.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C11.I02 Proyectos tractores de digitalización de la Administración General del Estado. Fomento del E' dentro de trabajo."
+        }
+      ]
+    },
+    {
+      "nombre": "igualdad",
+      "importe": 501248734.0,
+      "hijos": [
+        {
+          "nombre": "Actuaciones para la prevención integral de la violencia de género",
+          "importe": 303861448.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Actuaciones para la prevención integral de la violencia de género' dentro de igualdad."
+        },
+        {
+          "nombre": "Igualdad de oportunidades entre mujeres y hombres",
+          "importe": 155655376.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Igualdad de oportunidades entre mujeres y hombres' dentro de igualdad."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 20848210.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de igualdad."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Igualdad",
+          "importe": 13959885.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Igualdad' dentro de igualdad."
+        },
+        {
+          "nombre": "Igualdad de trato y diversidad",
+          "importe": 6923170.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Igualdad de trato y diversidad' dentro de igualdad."
+        },
+        {
+          "nombre": "C23.I01 Empleo Joven",
+          "importe": 645.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C23.I01 Empleo Joven' dentro de igualdad."
+        }
+      ]
+    },
+    {
+      "nombre": "juventud-infancia",
+      "importe": 163458963.0,
+      "hijos": [
+        {
+          "nombre": "Atención a la infancia y a las familias",
+          "importe": 134212970.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Atención a la infancia y a las familias' dentro de juventud-infancia."
+        },
+        {
+          "nombre": "Transferencias y libramientos internos",
+          "importe": 12659900.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Transferencias y libramientos internos' dentro de juventud-infancia."
+        },
+        {
+          "nombre": "Dirección y Servicios Generales de Juventud e Infancia",
+          "importe": 11913973.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'Dirección y Servicios Generales de Juventud e Infancia' dentro de juventud-infancia."
+        },
+        {
+          "nombre": "C19.I01 Competencias digitales transversales. I+D+i+Digitalización",
+          "importe": 4672120.0,
+          "curiosidad": "Tu billete ha financiado la partida oficial 'C19.I01 Competencias digitales transversales. I+D+i+Digitalización' dentro de juventud-infancia."
+        }
+      ]
+    }
+  ]
+}
